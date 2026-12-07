@@ -1,0 +1,143 @@
+{
+  "Synthetic": {
+    "Baseline": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12",
+      "x13",
+      "x14",
+      "x15",
+      "x16",
+      "x17",
+      "x18",
+      "x19",
+      "proxy0",
+      "proxy1",
+      "constant"
+    ],
+    "mRMR": [
+      "proxy0",
+      "x1",
+      "x2",
+      "x17",
+      "constant",
+      "x18",
+      "x13",
+      "x10"
+    ],
+    "RFECV": [
+      "x0",
+      "x1",
+      "x2",
+      "proxy0",
+      "proxy1"
+    ],
+    "LASSO regression": [
+      "x0",
+      "x1",
+      "x2",
+      "x17",
+      "proxy0",
+      "proxy1"
+    ],
+    "L1 logistic": [
+      "x0",
+      "x1",
+      "x2",
+      "x17",
+      "proxy0",
+      "proxy1"
+    ]
+  },
+  "WDBC": {
+    "Baseline": [
+      "radius_mean",
+      "texture_mean",
+      "perimeter_mean",
+      "area_mean",
+      "smoothness_mean",
+      "compactness_mean",
+      "concavity_mean",
+      "concave_points_mean",
+      "symmetry_mean",
+      "fractal_dimension_mean",
+      "radius_se",
+      "texture_se",
+      "perimeter_se",
+      "area_se",
+      "smoothness_se",
+      "compactness_se",
+      "concavity_se",
+      "concave_points_se",
+      "symmetry_se",
+      "fractal_dimension_se",
+      "radius_worst",
+      "texture_worst",
+      "perimeter_worst",
+      "area_worst",
+      "smoothness_worst",
+      "compactness_worst",
+      "concavity_worst",
+      "concave_points_worst",
+      "symmetry_worst",
+      "fractal_dimension_worst"
+    ],
+    "mRMR": [
+      "concave_points_mean",
+      "texture_worst",
+      "perimeter_worst",
+      "area_se",
+      "concavity_worst",
+      "smoothness_worst",
+      "concave_points_worst",
+      "symmetry_worst"
+    ],
+    "RFECV": [
+      "radius_mean",
+      "texture_mean",
+      "perimeter_mean",
+      "area_mean",
+      "concavity_mean",
+      "concave_points_mean",
+      "radius_se",
+      "perimeter_se",
+      "area_se",
+      "compactness_se",
+      "radius_worst",
+      "texture_worst",
+      "perimeter_worst",
+      "area_worst",
+      "smoothness_worst",
+      "concavity_worst",
+      "concave_points_worst",
+      "symmetry_worst"
+    ],
+    "LASSO regression": [
+      "concave_points_mean",
+      "radius_worst",
+      "texture_worst",
+      "smoothness_worst",
+      "concave_points_worst",
+      "symmetry_worst"
+    ],
+    "L1 logistic": [
+      "concave_points_mean",
+      "radius_se",
+      "radius_worst",
+      "texture_worst",
+      "smoothness_worst",
+      "concave_points_worst",
+      "symmetry_worst"
+    ]
+  }
+}

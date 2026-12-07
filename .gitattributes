@@ -1,0 +1,3 @@
+# Preserve the original UCI dataset bytes across platforms.
+examples/data/wdbc.data -text
+examples/data/wdbc.names -text
