@@ -11,6 +11,8 @@ A small, modular Python package for supervised feature selection, implemented wi
 
 Standalone `LinearRegression` and binary `LogisticRegression`, validation, standardization, K-fold/stratified K-fold, train/test splitting, information estimates, and six evaluation metrics are included.
 
+The [French package report (PDF)](docs/Rapport_package_PyFeatureSelect.pdf) presents the architecture, mathematical foundations, pseudocode, public API, and verification of the package.
+
 ## Installation
 
 From the project directory:
